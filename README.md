@@ -8,6 +8,12 @@ Personal archive of reflections on psychology, philosophy, physics, epistemology
 Стиль автора — свободный. Это не учебник и не блог,
 а попытка структурировать внутренние наблюдения о сознании, реальности, мышлении и их границах.
 
+## Заметки
+
+- [Чувство дома и свобода принадлежности](notes/home-belonging-and-autonomy.md) —
+  различение родного места, принятия, условий присутствия и переживаемого
+  спокойствия; рабочие гипотезы о близости и возможности уходить.
+
 ## 📄 License
 
 This repository is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).  
